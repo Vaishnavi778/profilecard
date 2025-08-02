@@ -1,0 +1,40 @@
+.card {
+  width: 300px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #fbc8c8;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.title {
+  color: gray;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+button {
+  border: none;
+  outline: 0;
+  padding: 10px 20px;
+  margin-top: 15px;
+  color: white;
+  background-color: #007bff;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
